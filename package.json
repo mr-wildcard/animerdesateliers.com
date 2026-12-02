@@ -2,7 +2,7 @@
   "name": "animerdesateliers.com",
   "version": "1.0.0",
   "private": true,
-  "packageManager": "pnpm@12.24.0",
+  "packageManager": "pnpm@12.25.1",
   "devEngines": {
     "runtime": {
       "name": "node",
