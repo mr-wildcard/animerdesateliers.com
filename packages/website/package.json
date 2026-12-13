@@ -22,7 +22,7 @@
     "valtio": "2.3.2"
   },
   "devDependencies": {
-    "@astrojs/ts-plugin": "1.11.0",
+    "@astrojs/ts-plugin": "1.11.1",
     "@cloudflare/workers-types": "4.20260702.1",
     "@percy/cli": "1.33.2",
     "@tailwindcss/vite": "4.3.5",
