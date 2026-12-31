@@ -23,14 +23,14 @@
   },
   "devDependencies": {
     "@astrojs/ts-plugin": "1.11.1",
-    "@cloudflare/workers-types": "4.20260702.1",
+    "@cloudflare/workers-types": "5.20261225.1",
     "@percy/cli": "1.33.2",
     "@tailwindcss/vite": "4.3.5",
     "astro": "7.5.4",
     "morphdom": "2.7.8",
     "postcss": "8.5.35",
     "prettier": "3.10.3",
-    "prettier-plugin-astro": "0.14.1",
+    "prettier-plugin-astro": "1.1.2",
     "sharp": "0.35.6"
   }
 }

@@ -17,7 +17,7 @@ jobs:
 
     steps:
       - name: Checkout your repository using git
-        uses: actions/checkout@v5.1.0
+        uses: actions/checkout@v7.0.1
 
       - name: Get Cloudflare Pages deployment URL
         id: wait-for-cloudflare-deployment-url
@@ -28,7 +28,7 @@ jobs:
           cloudflare-pages-project: animer-des-ateliers
           branch-name: ${{ github.head_ref }}
 
-      - uses: pnpm/setup@v2.1.0
+      - uses: pnpm/setup@v3.2.0
         if: steps.wait-for-cloudflare-deployment-url.outputs.status == 'success'
         with:
           cache: true
