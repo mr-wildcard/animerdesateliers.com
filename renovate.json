@@ -4,6 +4,11 @@
   "minimumReleaseAge": "2 days",
   "rangeStrategy": "pin",
   "description": "Stay above pnpm's own minimumReleaseAge default of 24h: a lockfile pinning a fresher version fails --frozen-lockfile on Cloudflare Pages",
+  "osvVulnerabilityAlerts": true,
+  "vulnerabilityAlerts": {
+    "labels": ["security"],
+    "description": "Dependabot alerts feed these fix PRs, but only for direct dependencies; transitive fixes outside the parent's range need an override in pnpm-workspace.yaml"
+  },
   "lockFileMaintenance": {
     "enabled": true,
     "automerge": true,
@@ -49,6 +54,11 @@
       "matchManagers": ["github-actions"],
       "minimumReleaseAge": null,
       "description": "GitHub Actions often have no release timestamp, so the release-age check stays pending forever and blocks automerge; the pnpm lockfile concern does not apply to them"
+    },
+    {
+      "matchDepTypes": ["pnpm-workspace.overrides"],
+      "rangeStrategy": "replace",
+      "description": "Security overrides are floors (^x.y.z): keep them as ranges so lock file maintenance picks up later patches, instead of pinning them"
     }
   ]
 }
