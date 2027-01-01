@@ -20,7 +20,7 @@
   "author": "Julien Viala <dev.vialajulien@gmail.com>",
   "license": "MIT OR Apache-2.0",
   "devDependencies": {
-    "@cloudflare/workers-types": "5.20261225.1",
+    "@cloudflare/workers-types": "5.20261227.1",
     "wrangler": "4.177.0",
     "@types/node": "26.6.12",
     "@types/service-worker-mock": "2.0.4",
