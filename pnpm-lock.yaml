@@ -218,8 +218,8 @@ importers:
         specifier: 1.11.1
         version: 1.11.1(typescript@7.1.2)
       '@cloudflare/workers-types':
-        specifier: 5.20261227.1
-        version: 5.20261227.1
+        specifier: 5.20261229.1
+        version: 5.20261229.1
       '@percy/cli':
         specifier: 1.33.2
         version: 1.33.2(supports-color@10.2.2)(typescript@7.1.2)
@@ -251,8 +251,8 @@ importers:
   packages/workers/newsletter-subscription:
     devDependencies:
       '@cloudflare/workers-types':
-        specifier: 5.20261227.1
-        version: 5.20261227.1
+        specifier: 5.20261229.1
+        version: 5.20261229.1
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
@@ -584,8 +584,8 @@ packages:
   '@cloudflare/workers-types@5.20261217.1':
     resolution: {integrity: sha512-0Mav2trcrOoKasQhMZ23WjvmwMMRGfM2obbKsn24dWEq6i/75pZHy/4qNLkqrPQZjNG1N02o3zZokwbw74Zdqg==}
 
-  '@cloudflare/workers-types@5.20261227.1':
-    resolution: {integrity: sha512-IOfKM+ZSuVV98MrvvPOaHxArNLGr253KD8hLmrYJhBiiWKYydffJpN18qr78mxt16g0nEQ2djrYM27gRppFDBA==}
+  '@cloudflare/workers-types@5.20261229.1':
+    resolution: {integrity: sha512-cr1P8So1O2AZSr9nE2irIZgtwXjvlip3Y4KSg9uy44qbKgmWRjNrtkZb5t1Z3jzIrSmiJIhUfbSgd3k+fgQuHA==}
 
   '@cloudflare/workers-utils@0.67.1':
     resolution: {integrity: sha512-VOobtXfJ3bn1+SxNNywwKzP/I0hxteHygZI8hPjoxqXSBgsIARDrhCuLE3pkhiMCjSep/I9BBhaKjHKqW85otA==}
@@ -3869,7 +3869,7 @@ snapshots:
 
   '@cloudflare/workers-types@5.20261217.1': {}
 
-  '@cloudflare/workers-types@5.20261227.1': {}
+  '@cloudflare/workers-types@5.20261229.1': {}
 
   '@cloudflare/workers-utils@0.67.1':
     dependencies:
